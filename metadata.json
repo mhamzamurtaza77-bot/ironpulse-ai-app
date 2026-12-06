@@ -1,0 +1,6 @@
+{
+  "name": "IronPulse Fitness Studio",
+  "description": "Luxury 24/7 biometric fitness club mobile app featuring 3D scroll showcase, live trial booking, Aria AI Coach, and Owner Portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="voltBg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCFF4D" />
+      <stop offset="50%" stop-color="#C8FF00" />
+      <stop offset="100%" stop-color="#9BE000" />
+    </linearGradient>
+    <linearGradient id="obsidianPlate" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222630" />
+      <stop offset="100%" stop-color="#0B0D11" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#voltBg)" />
+
+  <!-- Subtle dark inner rim -->
+  <rect x="20" y="20" width="472" height="472" rx="96" stroke="#0F1115" stroke-opacity="0.14" stroke-width="6" />
+
+  <!-- Back biometric pulse ring -->
+  <path
+    d="M148 364C88.5 304.5 88.5 207.5 148 148C207.5 88.5 304.5 88.5 364 148"
+    stroke="#0F1115"
+    stroke-width="28"
+    stroke-linecap="round"
+  />
+
+  <!-- Interlocking geometric dumbbell rotated -45deg -->
+  <g transform="rotate(-45 256 256)">
+    <!-- Center shaft -->
+    <rect x="148" y="232" width="216" height="48" rx="16" fill="url(#obsidianPlate)" />
+    <!-- Specular metallic highlight on shaft -->
+    <rect x="166" y="242" width="180" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.22" />
+    <!-- Left inner & outer plates -->
+    <rect x="112" y="170" width="46" height="172" rx="16" fill="url(#obsidianPlate)" />
+    <rect x="64" y="194" width="38" height="124" rx="13" fill="#181B22" />
+    <!-- Right inner & outer plates -->
+    <rect x="354" y="170" width="46" height="172" rx="16" fill="url(#obsidianPlate)" />
+    <rect x="410" y="194" width="38" height="124" rx="13" fill="#181B22" />
+  </g>
+
+  <!-- Front interlocking pulse arc -->
+  <path
+    d="M386 176C422 232 414 310 362 360C314 406 236 414 180 380"
+    stroke="#0F1115"
+    stroke-width="28"
+    stroke-linecap="round"
+  />
+
+  <!-- Pulse spark node -->
+  <circle cx="394" cy="164" r="20" fill="#0F1115" />
+  <circle cx="394" cy="164" r="8" fill="#C8FF00" />
+</svg>
